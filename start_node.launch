@@ -1,0 +1,9 @@
+<launch>
+
+    <node pkg="beginner_tutorials" type="rec_node.py" name="speech_recognition" output="screen"/>
+
+    <node pkg="beginner_tutorials" type="center.py" name="center" output="screen"/>
+
+
+    <node pkg="beginner_tutorials" type="arduino_connect.py" name="arduino_node" output="screen"/>
+</launch>
